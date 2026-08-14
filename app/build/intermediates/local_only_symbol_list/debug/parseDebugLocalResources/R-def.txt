@@ -1,0 +1,20 @@
+R_DEF: Internal format may change without notice
+local
+id btnGoRegister
+id btnGyms
+id btnLogin
+id btnLogout
+id btnNotifs
+id btnPerfil
+id btnRegister
+id etEmail
+id etPassword
+id etUsername
+id tvResult
+id tvStatus
+layout activity_login
+layout activity_main
+layout activity_register
+string app_name
+style Theme.ScorpionCombat
+xml network_security_config

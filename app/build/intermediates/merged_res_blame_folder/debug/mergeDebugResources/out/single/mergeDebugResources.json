@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "com.scorpioncombat.app-debug-31:/xml_network_security_config.xml.flat",
+        "source": "com.scorpioncombat.app-main-33:/xml/network_security_config.xml"
+    },
+    {
+        "merged": "com.scorpioncombat.app-debug-31:/layout_activity_register.xml.flat",
+        "source": "com.scorpioncombat.app-main-33:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.scorpioncombat.app-debug-31:/layout_activity_login.xml.flat",
+        "source": "com.scorpioncombat.app-main-33:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.scorpioncombat.app-debug-31:/layout_activity_main.xml.flat",
+        "source": "com.scorpioncombat.app-main-33:/layout/activity_main.xml"
+    }
+]
