@@ -1,0 +1,9 @@
+Proyecto: FatOrder (App Android + Backend Django)
+
+Nombre: Hector Galindo Luevano
+
+Rol en el proyecto:
+[Hector, edita este archivo con tu rol real en el proyecto antes de hacer commit]
+
+Actividades principales:
+- [Lista aqui tus actividades dentro de FatOrder]
