@@ -1,0 +1,19 @@
+Proyecto: FatOrder (App Android + Backend Django)
+
+Nombre: Eduardo Izrael Miranda Salazar
+Matricula: 302210615
+
+Rol en el proyecto:
+Desarrollador full-stack del proyecto. Estoy a cargo del desarrollo de la
+app Android nativa en Kotlin (login, registro, consulta de perfil, catalogo
+de gyms y notificaciones, manejo de sesion con SharedPreferences), asi como
+del backend en Django/DRF que consume la app (apps de gyms, attendance y
+progress). Tambien me encargo de la documentacion tecnica del proyecto y de
+resolver bugs reportados durante las pruebas.
+
+Actividades principales:
+- Desarrollo de las Activities de la app (LoginActivity, RegisterActivity,
+  MainActivity) y del cliente HTTP (ApiClient.kt).
+- Manejo de sesion y token de autenticacion (Session.kt).
+- Modelado de datos en el backend (gyms, disciplinas, planes, asistencia).
+- Documentacion tecnica y pruebas del sistema.
